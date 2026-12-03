@@ -17,6 +17,7 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0001-two-sum/) | Easy |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,6 +30,7 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0039-combination-sum](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0078-subsets](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0078-subsets/) | Medium |
@@ -38,4 +40,8 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | ------- | ------- |
 | [0078-subsets](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0090-subsets-ii/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 <!---LeetCode Topics End-->
