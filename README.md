@@ -10,6 +10,7 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | [0039-combination-sum](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0090-subsets-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -35,6 +36,7 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | [0039-combination-sum](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0040-combination-sum-ii/) | Medium |
 | [0046-permutations](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0090-subsets-ii/) | Medium |
 ## Bit Manipulation
@@ -46,4 +48,8 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0047-permutations-ii](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0047-permutations-ii/) | Medium |
 <!---LeetCode Topics End-->
