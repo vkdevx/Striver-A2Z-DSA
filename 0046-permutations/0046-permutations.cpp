@@ -6,12 +6,12 @@ public:
             return ;
         }
         for(int i = ind ; i< n ; i++){
-            for(int j = ind ; j< n ; j++){
-                swap(nums[i], nums[j]);
+            
+                swap(nums[i], nums[ind]);
                 fun(nums , n , ind+1 ,st );
-                swap(nums[i], nums[j]);
+                swap(nums[i], nums[ind]);
                 
-            }
+            
         }
         
     }
@@ -23,7 +23,7 @@ public:
         for( auto it:st){
             ans.push_back(it);
         }
-        reverse(ans.begin() , ans.end());
+
         return ans;
     }
 };
