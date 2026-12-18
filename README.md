@@ -50,6 +50,7 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0020-valid-parentheses](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0020-valid-parentheses/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,4 +59,12 @@ My  C++ solutions to Striver A2Z DSA sheet and Leetcode problems .
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0051-n-queens/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/vkdevx/Striver-A2Z-DSA/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
